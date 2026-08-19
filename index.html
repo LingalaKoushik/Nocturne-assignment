@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nocturne turns any glaring white page into warm, dimmed, paginated reading — in one click. A bookmarklet for tired eyes.">
+  <title>Nocturne — the web, in candlelight</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      Nocturne <span class="star">✦</span>
+    </div>
+    <div class="nav-links">
+      <a href="#demo">The demo</a>
+      <a href="#ritual">The ritual</a>
+      <a href="#honesty">The honesty</a>
+    </div>
+    <div class="nav-right">
+      <button class="nav-settings" id="nav-settings" aria-label="Settings">⚙</button>
+      <button class="nav-cta" id="nav-get">Get Nocturne</button>
+    </div>
+  </nav>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label fade-in">
+          <span class="star">✦</span> A bookmarklet for tired eyes
+        </div>
+
+        <h1 class="hero-title fade-in">
+          The harsh web,<br>
+          softened to<br>
+          <em>candlelight.</em>
+        </h1>
+
+        <p class="hero-description fade-in">
+          Nocturne turns any glaring white page into warm, dimmed, paginated reading — in one click. No account, no extension store, no tracking. Drag the handle: that isn't a video, it's the real filter.
+        </p>
+
+        <div class="hero-actions fade-in">
+          <button class="btn-primary" id="hero-cta">
+            Get Nocturne — free <span class="arrow">→</span>
+          </button>
+          <button class="btn-secondary" id="hero-ritual">The ritual, in three moves</button>
+        </div>
+
+        <div class="hero-stats fade-in">
+          <div class="stat"><span class="star">✦</span> 0 accounts</div>
+          <div class="stat"><span class="star">✦</span> 0 trackers</div>
+          <div class="stat"><span class="star">✦</span> 1 bookmarklet</div>
+        </div>
+      </div>
+
+      <div class="hero-demo fade-in" id="demo">
+        <div class="demo-slider-wrapper" id="demo-slider">
+          <!-- Before Side -->
+          <div class="demo-slide-before" id="demo-before">
+            <div class="demo-inner">
+              <div class="demo-before">
+                <span class="demo-badge">Before · 11:47 PM · 100% white</span>
+                <div class="demo-category">Focus · 6 min read</div>
+                <h3 class="demo-title">The Case for Going to Bed Early</h3>
+                <p class="demo-author">By M. Okonkwo — filed under <i>Vigor</i></p>
+                <p class="demo-text">There is a particular madness in reading a glowing rectangle at midnight. The article is good; the glare is not. Every lux the page throws is a small argument against tomorrow morning.</p>
+                <p class="demo-quote">"The night was made for reading — just not at full brightness."</p>
+                <p class="demo-body-text">Researchers keep saying the same thing in different fonts: dim the page, warm the palette, and your brain stops confusing the screen with the sun. The words stay. The squinting goes.</p>
+                <div class="demo-footer">Page 1 / 3 · Warmth 72%</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- After Side (full width, behind) -->
+          <div class="demo-slide-after">
+            <div class="demo-inner">
+              <div class="demo-after">
+                <span class="demo-badge">After · Nocturne ✦</span>
+                <div class="demo-category">Focus · 6 min read</div>
+                <h3 class="demo-title">The Case for Going to Bed Early</h3>
+                <p class="demo-author">By M. Okonkwo — filed under <i>Vigor</i></p>
+                <p class="demo-text">There is a particular madness in reading a glowing rectangle at midnight. The article is good; the glare is not. Every lux the page throws is a small argument against tomorrow morning.</p>
+                <p class="demo-quote">"The night was made for reading — just not at full brightness."</p>
+                <p class="demo-body-text">Researchers keep saying the same thing in different fonts: dim the page, warm the palette, and your brain stops confusing the screen with the sun. The words stay. The squinting goes.</p>
+                <div class="demo-footer">Page 1 / 3 · Warmth 72%</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Handle -->
+          <div class="slider-handle" id="slider-handle">
+            <div class="slider-circle">⇔</div>
+          </div>
+        </div>
+
+        <div class="demo-live-label">
+          <span>↔ Live demo</span>
+          <span>·</span>
+          <span>Real CSS filters, not a recording</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== MARQUEE SECTION ===== -->
+  <section class="marquee-section">
+    <div class="marquee-track" id="marquee-track">
+      <div class="marquee-content">
+        <div class="marquee-item"><span class="star">✦</span> <span>Just words</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>One click</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>No account</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Read in peace</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Just words</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>One click</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>No account</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Read in peace</span></div>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <div class="marquee-item"><span class="star">✦</span> <span>Just words</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>One click</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>No account</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Read in peace</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Just words</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>One click</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>No account</span></div>
+        <div class="marquee-item"><span class="star">✦</span> <span>Read in peace</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== RITUAL SECTION ===== -->
+  <section class="ritual-section" id="ritual">
+    <div class="container">
+      <div class="section-label fade-in">The Ritual</div>
+      <h2 class="section-title fade-in">
+        Three moves. Ten seconds. <em>Every single night.</em>
+      </h2>
+
+      <div class="steps-grid">
+        <div class="step-card fade-in fade-in-delay-1">
+          <div class="step-number">01</div>
+          <h3 class="step-title">Drag</h3>
+          <p class="step-description">
+            Drag the Nocturne chip onto your bookmarks bar. Once. Ten seconds, in any browser that has one — Chrome, Firefox, Safari, Arc, Edge.
+          </p>
+        </div>
+
+        <div class="step-card fade-in fade-in-delay-2">
+          <div class="step-number">02</div>
+          <h3 class="step-title">Click</h3>
+          <p class="step-description">
+            It's 11:47 PM and a white page glares back at you. Click the bookmark. The page re-renders in warm, dimmed type, right there on your device.
+          </p>
+        </div>
+
+        <div class="step-card fade-in fade-in-delay-3">
+          <div class="step-number">03</div>
+          <h3 class="step-title">Read</h3>
+          <p class="step-description">
+            Brightness down, warmth up, glare gone. Your melatonin survives the article. Finish the piece, close the tab, sleep.
+          </p>
+        </div>
+      </div>
+
+      <div class="steps-divider"></div>
+    </div>
+  </section>
+
+
+  <!-- ===== EMBER SECTION ===== -->
+  <section class="ember-section" id="ember">
+    <div class="container">
+      <div class="ember-left">
+        <div class="section-label fade-in">Three shades of night</div>
+        <h2 class="section-title fade-in" style="margin-bottom: 20px;">
+          Pick your <em>ember.</em>
+        </h2>
+        <p class="ember-description fade-in">
+          Three presets tuned against real pages, not color wheels. The preview runs the same filter the bookmarklet ships with.
+        </p>
+
+        <div class="ember-presets fade-in">
+          <div class="ember-preset" data-preset="candlelight" id="preset-candlelight">
+            <div class="ember-dot candlelight"></div>
+            <div class="ember-preset-info">
+              <h4>Candlelight</h4>
+              <p>For warm lamps and earlier evenings.</p>
+            </div>
+          </div>
+
+          <div class="ember-preset active" data-preset="amber" id="preset-amber">
+            <div class="ember-dot amber"></div>
+            <div class="ember-preset-info">
+              <h4>Amber</h4>
+              <p>The default. Deep, low, kind to retinas.</p>
+            </div>
+          </div>
+
+          <div class="ember-preset" data-preset="ember" id="preset-ember">
+            <div class="ember-dot ember-red"></div>
+            <div class="ember-preset-info">
+              <h4>Ember</h4>
+              <p>Barely-there red for 3 AM rabbit holes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ember-right fade-in">
+        <div class="ember-preview amber-mode" id="ember-preview">
+          <div class="preview-label" id="preview-label">Preview · Amber</div>
+          <h3 class="preview-title" id="preview-title">The words stay. The squinting goes.</h3>
+          <p class="preview-text" id="preview-text">
+            Dim the page, warm the palette, and your brain stops confusing the screen with the sun. This card is rendered with the exact CSS filter Nocturne applies to any page you click it on.
+          </p>
+          <img class="preview-image" id="preview-image" src="images/candle.jpg" alt="Warm candlelight atmosphere">
+          <div class="preview-filter" id="preview-filter">filter: sepia(0.6) brightness(0.68) hue-rotate(-10deg);</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== HONESTY SECTION ===== -->
+  <section class="honesty-section" id="honesty">
+    <div class="container">
+      <div class="honesty-left">
+        <div class="section-label fade-in">A note on honesty</div>
+        <h2 class="honesty-title fade-in">
+          No testimonials yet.<br>
+          <em>We launched today.</em>
+        </h2>
+        <p class="honesty-text fade-in">
+          You read that right. No invented user counts, no borrowed logos, no five-star theater. We could paste smiling stock faces here and call them "readers" — instead, here's the deal: the demo at the top of this page is the whole product. Try it on any page you love. If it earns a spot on your bookmarks bar, you'll be review number one.
+        </p>
+        <div class="honesty-badges fade-in">
+          <span class="honesty-badge">No fake reviews</span>
+          <span class="honesty-badge"><span class="star">✦</span></span>
+          <span class="honesty-badge">No fake logos</span>
+          <span class="honesty-badge"><span class="star">✦</span></span>
+          <span class="honesty-badge">No fake numbers</span>
+        </div>
+      </div>
+
+      <div class="honesty-right fade-in">
+        <div class="honesty-image">
+          <img src="images/reading.jpg" alt="Person reading by warm light at night">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-logo">
+        Nocturne <span class="star">✦</span>
+      </div>
+      <p class="footer-text">The web, in candlelight.</p>
+      <div class="footer-links">
+        <a href="#demo">Demo</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#honesty">Honesty</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
